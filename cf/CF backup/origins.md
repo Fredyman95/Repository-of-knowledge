@@ -1,19 +1,22 @@
 <!-- Shields - versions, discord etc. -->
-<p><a href="https://www.curseforge.com/minecraft/mc-mods/jsg-addon-rings/files/all" rel="nofollow"><img src="https://img.shields.io/badge/for_MC-1.12.2 | 1.20.1-orange" alt="Minecraft Versions"/></a>
+<p><a href="https://www.curseforge.com/minecraft/customization/jsg-addon-origins/files/all" rel="nofollow"><img src="https://img.shields.io/badge/for_MC-1.12.2 | 1.20.1 | 1.21.1-orange" alt="Minecraft Versions"/></a>
 <a href="https://discord.justsgmod.eu/" rel="nofollow"><img src="https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D" alt="Discord invite"/></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/jsg" rel="nofollow"><img src="https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6" alt="JSG"/></a></p>
+
+<!-- BACKUP Shields - versions, discord etc. -->
+[![Minecraft Versions](<https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg>)](https://www.curseforge.com/minecraft/customization/jsg-addon-origins/files/all) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![GitHub](https://img.shields.io/badge/-GitHub-2d2d2d?style=flat-square&logo=GitHub&logoColor=white)](https://github.com/Tau-ri-Dev)
 
 <!-- Warning JSg is needed -->
 <table style="width:100%">
   <tr>
     <th>
-      <h2><p style="font-family:monospace;text-align:center"><strong>IMPORTANT</strong></p></h2>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
     </th>
-  </tr>
-  <tr>
     <th>
-      <p style="font-family:monospace;text-align:center">
-      <a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (JSG) is a mandatory dependency for mod. This addon must be paired with right version of Just Stargate Mod (JSG). If you are running JSG below 5.1.0.0, use addon version 1.0.1.0. For JSG 5.1.0.0 and higher, you must upgrade to addon version 2.0.0.0.</a></p>
+      <h2> <p style="font-family:monospace;text-align:center"> NOTICE </p></h2> <p style="font-family:monospace;text-align:center"><h4> <a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (JSG) is a mandatory dependency for mod. This addon must be paired with right version of Just Stargate Mod (JSG). If you are running JSG below 5.1.0.0, use addon version 1.0.1.0. For JSG 5.1.0.0 and higher, you must upgrade to addon version 2.0.0.0.</a></h4>
+    </th>
+    <th>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
     </th>
   </tr>
 </table>
@@ -51,12 +54,8 @@
 
 <!--Installation guide -->
 <hr/>
-
-<table style="width:100%">
-<tr><th>
 <h2><h2><p style="font-family:monospace;text-align:center">Integration Guide<br></p></h2>
-</th></tr>
-</table>
+
 <h3><p style="font-family:monospace;text-align:left"><strong>Version 1.0.1.0<br></strong></p></h3>
 <p style="font-family:monospace">1. Extract downloaded .zip file<br>2. Open <code>src</code> folder<br>3. Merge <code>assets</code> folder with <code>assets</code> folder inside <strong>jsg config</strong> folder - location: <code>.minecraft\config\jsg</code></br>4. Launch Minecraft with <strong>Forge and JSG</strong></br>5.  Join any world and run command <code>/jsg originsimport</code> to import new origins<br>    * This command is server-side - on multiplayer will be changed <strong>ONLY</strong> server side config<br>    * This command require permission level 2 and heigher<br><br></p>
 

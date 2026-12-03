@@ -1,14 +1,18 @@
 <!-- Shields - versions, discord etc. -->
-<p><a href="https://www.curseforge.com/minecraft/mc-mods/jsg/files" rel="nofollow"><img src="https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg" alt="Minecraft Versions"/></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/jsg/files" rel="nofollow"><img src="https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg" alt="Minecraft Versions"/></a>
 <a href="https://discord.justsgmod.eu/" rel="nofollow"><img src="https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D" alt="Discord invite"/></a>
-<a href="https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg" rel="nofollow"><img src="https://img.shields.io/youtube/channel/subscribers/UChxSgOztJWUVqmw7TcZ-uMg?style=flat-square&label= &logo=youtube&logoColor=ff2129&color=2d2d2d" alt="YouTube"/></a>
-<a href="https://github.com/Tau-ri-Dev" rel="nofollow"><img src="https://img.shields.io/badge/-GitHub-2d2d2d?style=flat-square&logo=GitHub&logoColor=white" alt="GitHub"/></a></p>
+<a href="https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg" rel="nofollow"><img src="https://img.shields.io/badge/youtube-red?logo=youtube" alt="YouTube"/></a>
+<a href="https://github.com/Tau-ri-Dev" rel="nofollow"><img src="https://img.shields.io/badge/-GitHub-2d2d2d?style=flat-square&logo=GitHub&logoColor=white" alt="GitHub"/></a>
 
-<!-- Main banner with current version of 1.20.1 -->
+<!-- Sometimes CF required badges in different format so if top isnt working right use this one instead... -->
+[![Minecraft Versions](<https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg>)](https://www.curseforge.com/minecraft/mc-mods/jsg/files) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![GitHub](https://img.shields.io/badge/-GitHub-2d2d2d?style=flat-square&logo=GitHub&logoColor=white)](https://github.com/Tau-ri-Dev)
+
+
+<!-- Main banner with current update... -->
 <table style="width:100%">
   <tr>
     <th>
-      <p><img src="https://github.com/Fredyman95/Repository-of-knowledge/blob/main/cf/banner.png?raw=true" alt="Mechanical Update"/>
+      <p><img src="https://github.com/Fredyman95/Repository-of-knowledge/blob/main/cf/banner.png?raw=true" alt="Separation Update"/>
     </th>
   </tr>
 </table>
@@ -32,6 +36,22 @@
             <a href="https://discord.justsgmod.eu/" rel="nofollow"><img src="https://files.justsgmod.eu/Discord.png_1674321736.png" alt="discord button"/></a>
         </th>
     </tr>
+</table>
+
+<!-- WARNING -->
+<table style="width:100%">
+  <tr>
+    <th>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
+    </th>
+    <th>
+      <h2> <p style="font-family:monospace;text-align:center"> NOTICE </p></h2> <p style="font-family:monospace;text-align:center"><h4> Starting from version 6.0.0.0, JSG requires JSG:Core mod. Worlds created prior to version 6.0.0.0 are not backwards compatible! </h4> &nbsp; <h4>
+      <a href="https://github.com/Tau-ri-Dev/Mod-JSGCore-public/releases" rel="nofollow">→ Due to longer approval times for new projects, you can download JSG:Core on our GitHub ←</a> </p> </h4>
+    </th>
+    <th>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
+    </th>
+  </tr>
 </table>
 
 <!-- introduction of Mod -->
@@ -73,21 +93,26 @@
 
 <!-- Trailer-->
 <p><img src="https://media.forgecdn.net/attachments/955/122/trailer.png" alt="Trailer"/>
-<span><iframe width="1000" height="560" src="https://www.youtube.com/embed/Bq9I--lW7eI?si=5Qkcbbsk0SEChTSv" frameborder="0" allowfullscreen="allowfullscreen"></iframe></span>
+<span><iframe width="1000" height="560" src="https://www.youtube.com/embed/Ydd8Y2ynO3U?si=C4VT_17_3lrkktfW" frameborder="0" allowfullscreen="allowfullscreen"></iframe></span>
 &nbsp;
 &nbsp;
 
-<!--SG Journey -->
+<!--SG Journey and lowpoly -->
 <hr/>
 <table style="width:100%">
   <tr>
     <th>
-      <h2><p style="font-family:monospace;text-align:center">Looking for a Vanilla-style Stargate mod?</p></h2>
+      <h2><p style="font-family:monospace;text-align:center">Looking for a Vanilla-style Experience?</p></h2>
     </th>
   </tr>
   <tr>
     <th>
-      <p style="font-family:monospace;text-align:center"><a href="https://www.curseforge.com/minecraft/mc-mods/sgjourney">If you prefer a mod that stays closer to the classic Minecraft aesthetic, you have to try Stargate Journey. Stargate Journey is a masterpiece of 'Minecrafty' design, blending the Stargate universe perfectly with the game’s original look.</a></p>
+      <p style="font-family:monospace;text-align:center"><a href="https://www.curseforge.com/minecraft/texture-packs/jsg-low-poly">Want to try JSG, but prefer Vanilla+ mods? We’ve got the perfect solution for you! Introducing a resource pack that replaces all HD models with simplified versions to give you that true Vanilla+ vibe.</a></p>
+    </th>
+  </tr>
+  <tr>
+    <th>
+      <p style="font-family:monospace;text-align:center"><a href="https://www.curseforge.com/minecraft/mc-mods/sgjourney">If you prefer classic Minecraft simplicity without overly complex mechanics, you have to try Stargate Journey. It’s a super user-friendly mod that brings the Stargate universe into the game seamlessly, with no deep lore knowledge required.</a></p>
     </th>
   </tr>
 </table>
