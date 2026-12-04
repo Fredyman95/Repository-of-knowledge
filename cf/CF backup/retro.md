@@ -3,17 +3,21 @@
 <a href="https://discord.justsgmod.eu/" rel="nofollow"><img src="https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D" alt="Discord invite"/></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/jsg" rel="nofollow"><img src="https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6" alt="JSG"/></a></p>
 
+<!-- BACKUP Shields - versions, discord etc. -->
+[![Minecraft Versions](<https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg>)](https://www.curseforge.com/minecraft/texture-packs/jsg-sd/files/all) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![JustStargateMod](<https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6>)](https://www.curseforge.com/minecraft/mc-mods/jsg)
+
+
 <!-- Warning JSg is needed -->
 <table style="width:100%">
   <tr>
     <th>
-      <h2><p style="font-family:monospace;text-align:center"><strong>IMPORTANT</strong></p></h2>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
     </th>
-  </tr>
-  <tr>
     <th>
-      <p style="font-family:monospace;text-align:center">
-<a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (JSG) is a mandatory dependency for resource pack. This resource must be paired with Just Stargate Mod (JSG) as it exclusively modifies JSG textures and assets.</a></p>
+      <h2> <p style="font-family:monospace;text-align:center"> NOTICE </p></h2> <p style="font-family:monospace;text-align:center"><h4> <a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (JSG) and JSG:Core are a mandatory dependency for resource pack. This resource must be paired with Just Stargate Mod (JSG) and JSG:Core as it exclusively modifies JSG textures and assets.</a></h4>
+    </th>
+    <th>
+    <img src="https://raw.githubusercontent.com/Fredyman95/Repository-of-knowledge/refs/heads/main/cf/warning.png" alt="warning" width="100">
     </th>
   </tr>
 </table>

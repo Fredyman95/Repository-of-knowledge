@@ -4,7 +4,7 @@
 <a href="https://www.curseforge.com/minecraft/mc-mods/jsg" rel="nofollow"><img src="https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6" alt="JSG"/></a></p>
 
 <!-- BACKUP Shields - versions, discord etc. -->
-[![Minecraft Versions](<https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg>)](https://www.curseforge.com/minecraft/customization/jsg-addon-origins/files/all) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![GitHub](https://img.shields.io/badge/-GitHub-2d2d2d?style=flat-square&logo=GitHub&logoColor=white)](https://github.com/Tau-ri-Dev)
+[![Minecraft Versions](<https://cf.way2muchnoise.eu/versions/For MC_537047_all.svg>)](https://www.curseforge.com/minecraft/customization/jsg-addon-origins/files/all) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![JustStargateMod](<https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6>)](https://www.curseforge.com/minecraft/mc-mods/jsg)
 
 <!-- Warning JSg is needed -->
 <table style="width:100%">
