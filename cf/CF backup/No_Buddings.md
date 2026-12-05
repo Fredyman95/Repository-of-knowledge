@@ -3,6 +3,9 @@
 <a href="https://discord.justsgmod.eu/" rel="nofollow"><img src="https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D" alt="Discord invite"/></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/jsg" rel="nofollow"><img src="https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6" alt="JSG"/></a></p>
 
+<!-- BACKUP Shields - versions, discord etc. -->
+[![Minecraft Versions](<https://img.shields.io/badge/for_MC-1.20.1%20%7C%201.21.1-orange>)](https://www.curseforge.com/minecraft/data-packs/jsg-no-geodes/files/all) [![Discord invite](<https://img.shields.io/discord/881802052488011837?style=flat-square&label= &logo=discord&color=2D2D2D>)](https://discord.justsgmod.eu/) [![YouTube](<https://img.shields.io/badge/youtube-red?logo=youtube>)](https://www.youtube.com/channel/UChxSgOztJWUVqmw7TcZ-uMg) [![JustStargateMod](<https://img.shields.io/badge/-JustStargateMod-2d2d2d?style=flat-square&logo=Pinboard&logoColor=3c85e6>)](https://www.curseforge.com/minecraft/mc-mods/jsg)
+
 <!-- Datapck warning -->
 
 <table style="width:100%">
@@ -14,7 +17,7 @@
   <tr>
     <th>
       <p style="font-family:monospace;text-align:center">
-      <a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (JSG) is a mandatory dependency for this datapack. This pack does not contain standalone content and will fail to load without the JSG mod present. Please verify your mod list before creating a new world.</a></p>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/jsg-core">JSG:Core is a mandatory dependency for this datapack. This pack does not contain standalone content and will fail to load without the JSG:Core mod present. Please verify your mod list before creating a new world.</a></p>
     </th>
   </tr>
 </table>
